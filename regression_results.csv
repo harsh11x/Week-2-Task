@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2,CV R2
+Linear Regression,42.79,53.85,0.453,0.482
+Decision Tree,47.05,59.74,0.326,0.286
+Random Forest,44.28,54.46,0.44,0.421
+KNN,42.78,54.49,0.44,0.403

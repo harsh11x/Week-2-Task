@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,CV Accuracy
+Logistic Regression,0.982,0.986,0.986,0.986,0.981
+Decision Tree,0.939,0.958,0.944,0.951,0.921
+Random Forest,0.956,0.959,0.972,0.966,0.958
+KNN,0.974,0.96,1.0,0.98,0.97
